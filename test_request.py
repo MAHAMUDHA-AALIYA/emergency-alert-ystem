@@ -3,7 +3,7 @@ import requests
 # Example data for emergency alert
 url="http://127.0.0.1:5000/emergency"
 data = {
-    "name": "Mahdiya",
+    "name": "Aali",
     "phone": "9999999999",
     "home_address": "123 Street, City",
     "latitude": "12.9716",
